@@ -67,7 +67,7 @@ dependencies:
       url: https://github.com/GhostenEditor/Ghosten-Player-flutter-packages.git
       path: video_player
       ref: v0.0.10
-  volume_controller: ^3.4.1
+  volume_controller: ^3.7.1
   webview_cookie_manager_plus: ^2.0.17
   webview_flutter: ^4.13.1
   xml: 6.5.0
