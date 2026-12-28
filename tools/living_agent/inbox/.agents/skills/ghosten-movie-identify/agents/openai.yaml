@@ -1,0 +1,4 @@
+interface:
+  display_name: "核实影视作品"
+  short_description: "按片名、别名、错字或多音字首字母核对电影、剧集的身份与首映年份。"
+  default_prompt: "使用 $ghosten-movie-identify 核实一部影片的名字和首映年份。"

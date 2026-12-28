@@ -1,0 +1,75 @@
+{
+  "results": [
+    {
+      "ref": "f_7q",
+      "rev": "r_K0",
+      "status": "suggest",
+      "title": "长安夜雪",
+      "year": null,
+      "kind": "episode",
+      "season": 2,
+      "episode": 4,
+      "edition": null,
+      "evidence": [
+        "candidate",
+        "homophone",
+        "parent",
+        "neighbors",
+        "season_mark",
+        "episode_mark"
+      ],
+      "alternatives": []
+    },
+    {
+      "ref": "f_j3",
+      "rev": "r_D8",
+      "status": "review",
+      "title": "甄嬛传",
+      "year": null,
+      "kind": "episode",
+      "season": null,
+      "episode": 8,
+      "edition": null,
+      "evidence": [
+        "candidate",
+        "homophone",
+        "episode_mark"
+      ],
+      "alternatives": [
+        "后宫·甄嬛传"
+      ]
+    },
+    {
+      "ref": "f_N4",
+      "rev": "r_K0",
+      "status": "review",
+      "title": "长安夜雪",
+      "year": null,
+      "kind": "multi",
+      "season": 2,
+      "episode": null,
+      "edition": null,
+      "evidence": [
+        "parent",
+        "multi_mark",
+        "season_mark"
+      ],
+      "alternatives": []
+    },
+    {
+      "ref": "f_z6",
+      "rev": "r_F2",
+      "status": "unknown",
+      "title": null,
+      "year": null,
+      "kind": null,
+      "season": null,
+      "episode": null,
+      "edition": null,
+      "evidence": [
+        "insufficient"
+      ],
+      "alternatives": []
+    }
+  ]
+}

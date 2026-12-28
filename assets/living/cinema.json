@@ -1,0 +1,124 @@
+{
+  "name": "开放影院",
+  "titles": [
+    {
+      "id": "bunny",
+      "name": "大雄兔",
+      "category": "动画电影",
+      "year": "2008",
+      "description": "三只捣蛋鬼搅乱了午后的森林，大兔子决定好好教训它们。",
+      "poster": "assets/living/bunny.jpg",
+      "url": "https://media.w3.org/2010/05/bunny/movie.mp4",
+      "alternatives": [
+        {
+          "name": "流媒体",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        },
+        {
+          "name": "备用 720p",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Big_Buck_Bunny_alt.webm"
+        }
+      ]
+    },
+    {
+      "id": "elephantsdream",
+      "name": "大象之梦",
+      "category": "科幻电影",
+      "year": "2006",
+      "description": "普鲁格和埃莫穿行在一台巨大的机器里，却看见了全然不同的世界。",
+      "poster": "assets/living/elephantsdream.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a2/Elephants_Dream_%282006%29.webm/Elephants_Dream_%282006%29.webm.720p.vp9.webm",
+      "alternatives": [
+        {
+          "name": "高清 1080p",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a2/Elephants_Dream_%282006%29.webm/Elephants_Dream_%282006%29.webm.1080p.vp9.webm"
+        },
+        {
+          "name": "流畅 480p",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/a/a2/Elephants_Dream_%282006%29.webm/Elephants_Dream_%282006%29.webm.480p.vp9.webm"
+        }
+      ]
+    },
+    {
+      "id": "caminandes3",
+      "name": "羊驼历险记 3",
+      "category": "动漫",
+      "year": "2016",
+      "description": "冰天雪地里，羊驼和企鹅盯上了同一颗红果子。",
+      "poster": "assets/living/caminandes3.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Caminandes_3_-_Llamigos_-_Blender_Animated_Short.webm"
+    },
+    {
+      "id": "sintel",
+      "name": "辛特尔",
+      "category": "奇幻电影",
+      "year": "2010",
+      "description": "雪山深处，女孩终于找到了幼龙的踪迹。十五分钟完整电影。",
+      "poster": "assets/living/sintel.png",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f1/Sintel_movie_4K.webm/Sintel_movie_4K.webm.720p.vp9.webm",
+      "alternatives": [
+        {
+          "name": "高清 1080p",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f1/Sintel_movie_4K.webm/Sintel_movie_4K.webm.1080p.vp9.webm"
+        },
+        {
+          "name": "流畅 480p",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f1/Sintel_movie_4K.webm/Sintel_movie_4K.webm.480p.vp9.webm"
+        }
+      ]
+    },
+    {
+      "id": "spritefright",
+      "name": "精灵惊魂",
+      "category": "动画电影",
+      "year": "2021",
+      "description": "一群少年闯入精灵栖息的森林，野营之夜成了一场惊险的逃亡。含惊悚场面。",
+      "poster": "assets/living/spritefright.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Sprite_Fright_-_Blender_Open_Movie-full_movie.webm"
+    },
+    {
+      "id": "cosmoslaundromat",
+      "name": "宇宙洗衣店",
+      "category": "奇幻电影",
+      "year": "2015",
+      "description": "荒岛上的羊遇见了一位推销员。一个神秘的计时器让它得以体验另一种人生。",
+      "poster": "assets/living/cosmoslaundromat.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm"
+    },
+    {
+      "id": "tearsofsteel",
+      "name": "钢铁之泪",
+      "category": "科幻电影",
+      "year": "2012",
+      "description": "一群科学家在阿姆斯特丹重演往事，试图阻止机器人毁灭世界。",
+      "poster": "assets/living/tearsofsteel.png",
+      "url": "https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov"
+    },
+    {
+      "id": "blender-collection",
+      "name": "开放动画短片集",
+      "category": "动漫",
+      "year": "",
+      "description": "从冰封山谷到失控的太空飞船，连续观看四部 Blender Studio 独立短片。",
+      "poster": "assets/living/wingit.jpg",
+      "episodes": [
+        {
+          "name": "春",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Spring_-_Blender_Open_Movie.webm"
+        },
+        {
+          "name": "飞向太空",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/WING_IT%21_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "name": "咖啡快跑",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Coffee_Run_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "name": "电荷",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Charge_-_Blender_Open_Movie-full_movie.webm"
+        }
+      ]
+    }
+  ]
+}

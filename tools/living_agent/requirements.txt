@@ -1,0 +1,6 @@
+cryptography>=44.0.3
+jsonschema>=4.23,<5
+psutil>=6,<8
+PyYAML>=6.0.2,<7
+websockets>=16,<17
+zeroconf>=0.136,<1

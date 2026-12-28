@@ -1,0 +1,187 @@
+{
+  "events": {
+    "video": ["catalog", "search", "login", "account", "switch", "tunnel", "embedded", "detail", "resolve", "render", "later", "favorite", "history", "resume"],
+    "music": ["catalog", "login", "auth", "account", "resolve", "listen", "immersive", "skip"],
+    "lab": ["session", "guard"],
+    "app": [
+      "process",
+      "resume",
+      "pause",
+      "stop",
+      "startup",
+      "flutter_error",
+      "platform_error",
+      "fonts"
+    ],
+    "player": [
+      "flow",
+      "startup_path",
+      "ready_route",
+      "session",
+      "prepare",
+      "first_frame",
+      "buffer",
+      "switch_route",
+      "failure",
+      "resume",
+      "save",
+      "init_error",
+      "media_error",
+      "media"
+    ],
+    "update": [
+      "check",
+      "download",
+      "submit",
+      "install"
+    ],
+    "log": [
+      "dropped"
+    ],
+    "voice": [
+      "connect",
+      "recognize",
+      "decision",
+      "control",
+      "reply",
+      "session"
+    ],
+    "quark": [
+      "seek_probe",
+      "scan",
+      "import",
+      "index"
+    ],
+    "follow": [
+      "gaps",
+      "sync"
+    ],
+    "cache": [
+      "request",
+      "complete"
+    ],
+    "rescue": [
+      "request",
+      "complete"
+    ],
+    "metadata": [
+      "refresh"
+    ],
+    "vod": [
+      "sync"
+    ],
+    "live": [
+      "load",
+      "first_frame",
+      "switch_route",
+      "failure"
+    ],
+    "ui": [
+      "navigate",
+      "detail",
+      "interaction",
+      "no_frames"
+    ],
+    "art": [
+      "load"
+    ],
+    "catalog": [
+      "refresh", "selection"
+    ],
+    "search": [
+      "local",
+      "remote",
+      "assist",
+      "open"
+    ],
+    "agent": [
+      "capabilities",
+      "search",
+      "follow",
+      "rescue",
+      "cache",
+      "commands",
+      "job",
+      "other"
+    ],
+    "lan": [
+      "window",
+      "list",
+      "submit",
+      "cancel",
+      "media",
+      "play"
+    ]
+  },
+  "metrics": [
+    "added",
+    "ahead_ms",
+    "attempts",
+    "audio_kbps",
+    "automatic",
+    "build_p95_us",
+    "bytes",
+    "code",
+    "cold",
+    "count",
+    "delivery_kbps",
+    "detail_ms",
+    "lookup_ms",
+    "probe_ms",
+    "byte_ms",
+    "resolve_ms",
+    "select_ms",
+    "decode_ms",
+    "diagnostic",
+    "dropped",
+    "failures",
+    "first_ms",
+    "fps",
+    "frames",
+    "fresh",
+    "http",
+    "input_us",
+    "inputs",
+    "installed",
+    "intervals",
+    "local",
+    "max_gap_us",
+    "night",
+    "offered",
+    "over_33ms",
+    "over_budget",
+    "partial",
+    "period_us",
+    "queued",
+    "raster_p95_us",
+    "ready",
+    "reason",
+    "removed",
+    "rendered",
+    "resumed",
+    "scene",
+    "shift",
+    "skipped",
+    "slow_build",
+    "slow_raster",
+    "slowest_ms",
+    "observed_ms",
+    "stall_ms",
+    "stalls",
+    "success",
+    "target",
+    "total_ms",
+    "transfer_kbps",
+    "turns",
+    "video_kbps"
+  ],
+  "statuses": [
+    "ok",
+    "error",
+    "timeout",
+    "cancel",
+    "skip",
+    "start",
+    "warn"
+  ]
+}

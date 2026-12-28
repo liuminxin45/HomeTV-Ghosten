@@ -1,0 +1,4 @@
+interface:
+  display_name: "核对播放版本"
+  short_description: "只读查看当前成员已经收录的剧集版本、季集缺口以及可用性证据。"
+  default_prompt: "使用 $ghosten-media-verify 检查当前成员可选的版本和缺集。"

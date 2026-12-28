@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 
 import 'package:api/api.dart';
@@ -6,22 +7,42 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'package:scaled_app/scaled_app.dart';
-import 'package:url_launcher/url_launcher_string.dart';
 
 import 'const.dart';
 import 'l10n/app_localizations.dart';
 import 'pages_tv/home.dart';
 import 'pages_tv/settings/settings_update.dart';
+import 'pages_tv/utils/lan_updates.dart';
 import 'providers/shortcut_tv.dart';
 import 'providers/user_config.dart';
 import 'theme.dart';
-import 'utils/check_update.dart';
-import 'utils/utils.dart';
+
+// The service binding can arrive before the local media endpoint is ready.
+// Keep a single call in flight and never log paths, tokens or service payloads.
+Future<bool> _waitForMedia() async {
+  final elapsed = Stopwatch()..start();
+  try {
+    for (final delay in [0, 500, 1500, 3000]) {
+      if (delay != 0) await Future<void>.delayed(Duration(milliseconds: delay));
+      final ok = await Api.initialized().timeout(const Duration(seconds: 6));
+      if (ok ?? false) return true;
+      debugPrint('Ghosten: no media endpoint after ${elapsed.elapsedMilliseconds}ms');
+    }
+  } on TimeoutException {
+    debugPrint('Ghosten: media service binding timeout');
+  } on MissingPluginException {
+    debugPrint('Ghosten: media plugin unavailable');
+  } on PlatformException catch (e) {
+    debugPrint('Ghosten: media platform error ${e.code}');
+  } on Exception {
+    debugPrint('Ghosten: media startup exception');
+  }
+  return false;
+}
 
 void main() async {
   ScaledWidgetsFlutterBinding.ensureInitialized(scaleFactor: (deviceSize) => deviceSize.width / 960);
-  final initialized = await Api.initialized();
-  if (initialized ?? false) {
+  if (await _waitForMedia()) {
     if (kIsWeb) {
       BrowserContextMenu.disableContextMenu();
     } else {
@@ -32,14 +53,6 @@ void main() async {
     final userConfig = await UserConfig.init();
     final shortcutTV = await ShortcutTV.init();
     Provider.debugCheckInvalidValueType = null;
-    if (userConfig.shouldCheckUpdate()) {
-      Future.microtask(() async {
-        final data = await checkUpdate(userConfig.updatePrerelease);
-        if (data != null) {
-          navigateTo(navigatorKey.currentContext!, const SettingsUpdate());
-        }
-      });
-    }
     runApp(
       MultiProvider(
         providers: [
@@ -75,7 +88,7 @@ class MainApp extends StatelessWidget {
         ...WidgetsApp.defaultShortcuts,
         const SingleActivator(LogicalKeyboardKey.select): const ActivateIntent(),
       },
-      home: const TVHomePage(),
+      home: const LanUpdateGuard(child: TVHomePage()),
       themeAnimationCurve: Curves.easeOut,
       builder: (context, widget) {
         return FocusTraversalGroup(
@@ -115,29 +128,26 @@ class UpdateToLatest extends StatelessWidget {
       darkTheme: tvDarkTheme,
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
-      home: Scaffold(
-        appBar: AppBar(backgroundColor: Colors.transparent),
-        extendBodyBehindAppBar: true,
-        body: Center(
-          child: Builder(
-            builder: (context) {
-              return Column(
-                mainAxisSize: MainAxisSize.min,
-                spacing: 10,
+      shortcuts: {
+        ...WidgetsApp.defaultShortcuts,
+        const SingleActivator(LogicalKeyboardKey.select): const ActivateIntent(),
+      },
+      home: const LanUpdateGuard(
+        child: Scaffold(
+          body: Center(
+            child: SizedBox(
+              width: 440,
+              child: Column(
                 children: [
-                  Text(AppLocalizations.of(context)!.versionDeprecatedTip, textAlign: TextAlign.center),
-                  FilledButton.tonal(
-                    onPressed: () {
-                      launchUrlString(
-                        'https://github.com/$repoAuthor/$repoName',
-                        browserConfiguration: const BrowserConfiguration(showTitle: true),
-                      );
-                    },
-                    child: Text(AppLocalizations.of(context)!.updateNow),
-                  ),
+                  SizedBox(height: 48),
+                  Text('媒体服务启动失败', style: TextStyle(fontSize: 24)),
+                  SizedBox(height: 8),
+                  Text('请重新打开 Ghosten Player，或在此检查局域网更新。'),
+                  SizedBox(height: 18),
+                  Expanded(child: SettingsUpdate()),
                 ],
-              );
-            },
+              ),
+            ),
           ),
         ),
       ),

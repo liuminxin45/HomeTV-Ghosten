@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "ref": "f_7q",
+      "rev": "r_K0",
+      "nameHint": "长庵叶雪.S02E04.mkv",
+      "parentHint": "长安夜雪 第二季",
+      "neighbors": [
+        "S02E03",
+        "S02E05"
+      ],
+      "candidates": [
+        "长安夜雪"
+      ]
+    },
+    {
+      "ref": "f_j3",
+      "rev": "r_D8",
+      "nameHint": "真环传.第08集",
+      "parentHint": null,
+      "neighbors": [],
+      "candidates": [
+        "甄嬛传",
+        "后宫·甄嬛传"
+      ]
+    },
+    {
+      "ref": "f_N4",
+      "rev": "r_K0",
+      "nameHint": "长庵叶雪.S02E06-E07",
+      "parentHint": "长安夜雪 第二季",
+      "neighbors": [
+        "S02E05",
+        "S02E08"
+      ],
+      "candidates": [
+        "长安夜雪"
+      ]
+    },
+    {
+      "ref": "f_z6",
+      "rev": "r_F2",
+      "nameHint": "01.mp4",
+      "parentHint": "杂项",
+      "neighbors": [],
+      "candidates": []
+    }
+  ]
+}

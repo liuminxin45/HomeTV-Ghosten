@@ -1,0 +1,4 @@
+interface:
+  display_name: "按偏好选片"
+  short_description: "按地区、类型、年份与评分挑选影片，处理换一批和希望多看新片的请求。"
+  default_prompt: "使用 $ghosten-movie-discover 推荐符合当前偏好的几部作品。"

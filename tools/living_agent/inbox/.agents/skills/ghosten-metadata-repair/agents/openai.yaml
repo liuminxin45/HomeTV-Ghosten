@@ -1,0 +1,4 @@
+interface:
+  display_name: "排查片名与海报"
+  short_description: "比对不同资料源的公开作品编号、译名、重映年代及海报错配并提出修正建议。"
+  default_prompt: "使用 $ghosten-metadata-repair 检查影片的海报和年份。"

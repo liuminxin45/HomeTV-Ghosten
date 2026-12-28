@@ -1,0 +1,16 @@
+{
+  "urls": [
+    {
+      "name": "星空影院 · NASA",
+      "url": "https://images-api.nasa.gov/search?q=solar%20system&media_type=video&page_size=20"
+    },
+    {
+      "name": "Blender 开放电影",
+      "url": "https://video.blender.org/api/v1/video-channels/blender_open_movies/videos?count=100"
+    },
+    {
+      "name": "Google Cast 试映",
+      "url": "https://storage.googleapis.com/cpe-sample-media/content.json"
+    }
+  ]
+}

@@ -17,8 +17,11 @@ import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 import io.flutter.plugin.common.MethodChannel.MethodCallHandler
 import io.flutter.plugins.GeneratedPluginRegistrant
+import local.hometv.ota.LanUpdater
 
 class MainFragment : FlutterFragment(), MethodCallHandler {
+    private var lanUpdater: LanUpdater? = null
+    private var updateChannel: MethodChannel? = null
     private var methodChannel: MethodChannel? = null
     private var deeplink: String? = null
     private var pipChannel: EventChannel? = null
@@ -32,6 +35,12 @@ class MainFragment : FlutterFragment(), MethodCallHandler {
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
         GeneratedPluginRegistrant.registerWith(flutterEngine)
+        if (requireActivity().packageName == "local.hometv") {
+            val updater = LanUpdater(requireActivity())
+            lanUpdater = updater
+            updateChannel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "local.hometv/updates")
+                .also { it.setMethodCallHandler(updater::handle) }
+        }
         methodChannel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, PLUGIN_NAMESPACE)
         methodChannel!!.setMethodCallHandler(this)
         pipChannel =
@@ -74,6 +83,14 @@ class MainFragment : FlutterFragment(), MethodCallHandler {
         })
     }
 
+
+    override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
+        updateChannel?.setMethodCallHandler(null)
+        updateChannel = null
+        lanUpdater?.destroy()
+        lanUpdater = null
+        super.cleanUpFlutterEngine(flutterEngine)
+    }
 
     override fun onMethodCall(call: MethodCall, result: MethodChannel.Result) {
         when (call.method) {

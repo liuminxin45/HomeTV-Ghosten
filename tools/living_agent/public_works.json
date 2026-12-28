@@ -1,0 +1,280 @@
+[
+  {
+    "key": "cn.1.hqnnYhH1QHLASx",
+    "title": "星际穿越",
+    "year": 2014,
+    "kind": "movie",
+    "aliases": [
+      "Interstellar"
+    ],
+    "story": "前飞行员库珀离开女儿，驾驶飞船穿过土星旁的虫洞，去太空为人类寻找新家。书架、手表与引力连接着父女。",
+    "director": "克里斯托弗·诺兰",
+    "cast": [
+      "马修·麦康纳",
+      "安妮·海瑟薇"
+    ],
+    "genre": "科幻 冒险",
+    "area": "美国",
+    "ids": {
+      "wikidata": "Q13417189",
+      "tmdb": "157336",
+      "imdb": "tt0816692"
+    }
+  },
+  {
+    "key": "cn.1.gKLrYUD8S0P8TB",
+    "title": "盗梦空间",
+    "year": 2010,
+    "kind": "movie",
+    "aliases": [
+      "Inception"
+    ],
+    "story": "盗梦者潜入他人梦境，把想法植入潜意识。层层嵌套的梦中梦、旋转的陀螺和折叠的城市。",
+    "director": "克里斯托弗·诺兰",
+    "cast": [
+      "莱昂纳多·迪卡普里奥",
+      "约瑟夫·高登-莱维特"
+    ],
+    "genre": "科幻 悬疑",
+    "area": "美国",
+    "ids": {
+      "wikidata": "Q43361",
+      "tmdb": "27205",
+      "imdb": "tt1375666"
+    }
+  },
+  {
+    "key": "cn.1.gKPkY0jBQnn2Sx",
+    "title": "无间道",
+    "year": 2002,
+    "kind": "movie",
+    "aliases": [
+      "Infernal Affairs"
+    ],
+    "story": "警方与黑帮互派卧底。两个卧底在不同阵营中潜伏。警察和黑社会的内鬼追查彼此身份，最后在天台对峙。",
+    "director": "刘伟强 麦兆辉",
+    "cast": [
+      "刘德华",
+      "梁朝伟",
+      "曾志伟",
+      "黄秋生"
+    ],
+    "genre": "犯罪 悬疑 警匪",
+    "area": "中国香港",
+    "ids": {
+      "wikidata": "Q714057",
+      "tmdb": "10775",
+      "imdb": "tt0338564"
+    }
+  },
+  {
+    "key": "wiki.Q105685552",
+    "title": "金手指",
+    "year": 2023,
+    "kind": "movie",
+    "aliases": [
+      "The Goldfinger"
+    ],
+    "story": "香港上市公司兴衰背后，廉政公署调查员追查金融诈骗案。",
+    "director": "庄文强",
+    "cast": [
+      "梁朝伟",
+      "刘德华",
+      "蔡卓妍"
+    ],
+    "genre": "剧情 犯罪",
+    "area": "中国香港",
+    "ids": {
+      "wikidata": "Q105685552",
+      "tmdb": "823598",
+      "imdb": "tt14099796"
+    }
+  },
+  {
+    "key": "wiki.Q248354",
+    "title": "无间道III：终极无间",
+    "year": 2003,
+    "kind": "movie",
+    "aliases": [
+      "Infernal Affairs III"
+    ],
+    "story": "卧底陈永仁死后，刘建明调查另一个警察，身份和记忆逐渐混淆。",
+    "director": "刘伟强 麦兆辉",
+    "cast": [
+      "刘德华",
+      "梁朝伟",
+      "黎明"
+    ],
+    "genre": "犯罪 悬疑",
+    "area": "中国香港",
+    "ids": {
+      "wikidata": "Q248354",
+      "tmdb": "14310",
+      "imdb": "tt0374339"
+    }
+  },
+  {
+    "key": "cn.2.PbJuaKOnSzHmMX",
+    "title": "甄嬛传",
+    "year": 2011,
+    "kind": "series",
+    "aliases": [
+      "后宫甄嬛传"
+    ],
+    "story": "甄嬛选秀入宫，在雍正后宫中面对皇后和华妃，从少女成长为太后。甘露寺和果郡王改变了她的命运。",
+    "director": "郑晓龙",
+    "cast": [
+      "孙俪",
+      "陈建斌",
+      "蔡少芬",
+      "蒋欣"
+    ],
+    "genre": "古装 宫斗",
+    "area": "中国大陆",
+    "ids": {}
+  },
+  {
+    "key": "cn.3.ZcEpcnN37pE2Dz",
+    "title": "现在就出发",
+    "year": 2023,
+    "kind": "series",
+    "aliases": [
+      "Natural High"
+    ],
+    "story": "沈腾和朋友们到户外旅行，在自然风光里展开游戏与露营。",
+    "director": "",
+    "cast": [
+      "沈腾",
+      "白敬亭"
+    ],
+    "genre": "综艺 真人秀 旅行",
+    "area": "中国大陆",
+    "ids": {}
+  },
+  {
+    "key": "series.bloodysmart",
+    "title": "聪明镇",
+    "year": 2026,
+    "kind": "series",
+    "aliases": [
+      "Bloody Smart"
+    ],
+    "story": "小镇的学生面临升学压力，成绩和排名背后藏着恐怖秘密。",
+    "director": "谢骏毅",
+    "cast": [],
+    "genre": "校园 恐怖 悬疑",
+    "area": "中国台湾",
+    "ids": {}
+  },
+  {
+    "key": "cn.2.PbZpb3OoRG8nM3",
+    "title": "金粉世家",
+    "year": 2003,
+    "kind": "series",
+    "aliases": [
+      "The Story of a Noble Family"
+    ],
+    "story": "民国豪门公子金燕西爱上女学生冷清秋，爱情在家族变故中走向破裂。",
+    "director": "李大为",
+    "cast": [
+      "陈坤",
+      "董洁",
+      "刘亦菲"
+    ],
+    "genre": "爱情 民国",
+    "area": "中国大陆",
+    "ids": {}
+  },
+  {
+    "key": "maze.44933",
+    "title": "人生切割术",
+    "year": 2022,
+    "kind": "series",
+    "aliases": [
+      "Severance"
+    ],
+    "story": "公司给员工做手术，隔离上班与下班的记忆。回家就忘记办公室发生的事，工作时又想不起家里的生活。",
+    "director": "",
+    "cast": [
+      "亚当·斯科特"
+    ],
+    "genre": "科幻 悬疑",
+    "area": "美国",
+    "ids": {
+      "tvmaze": "44933"
+    }
+  },
+  {
+    "key": "maze.38052",
+    "title": "末日地堡",
+    "year": 2023,
+    "kind": "series",
+    "aliases": [
+      "Silo"
+    ],
+    "story": "人们住在地下，外面的空气据说有毒，工程师调查地堡的秘密与真相。",
+    "director": "",
+    "cast": [
+      "丽贝卡·弗格森"
+    ],
+    "genre": "科幻 悬疑",
+    "area": "美国",
+    "ids": {
+      "tvmaze": "38052"
+    }
+  },
+  {
+    "key": "maze.169",
+    "title": "绝命毒师",
+    "year": 2008,
+    "kind": "series",
+    "aliases": [
+      "Breaking Bad"
+    ],
+    "story": "高中化学老师得了肺癌，和自己的学生一起制毒，想为家人留下钱。",
+    "director": "",
+    "cast": [
+      "布莱恩·克兰斯顿"
+    ],
+    "genre": "剧情 犯罪",
+    "area": "美国",
+    "ids": {
+      "tvmaze": "169"
+    }
+  },
+  {
+    "key": "cn.1.gaLlY0n5RXfAUR",
+    "title": "泰坦尼克号",
+    "year": 1997,
+    "kind": "movie",
+    "aliases": [
+      "Titanic"
+    ],
+    "story": "豪华邮轮撞上冰山沉没，杰克和露丝在船上相爱。",
+    "director": "詹姆斯·卡梅隆",
+    "cast": [
+      "莱昂纳多·迪卡普里奥",
+      "凯特·温丝莱特"
+    ],
+    "genre": "爱情 灾难",
+    "area": "美国",
+    "ids": {}
+  },
+  {
+    "key": "cn.1.gaLiYkT5Qnb3Sx",
+    "title": "阿凡达",
+    "year": 2009,
+    "kind": "movie",
+    "aliases": [
+      "Avatar"
+    ],
+    "story": "退伍军人前往潘多拉星球，借助蓝色纳美人的身体进入森林。",
+    "director": "詹姆斯·卡梅隆",
+    "cast": [
+      "萨姆·沃辛顿"
+    ],
+    "genre": "科幻 冒险",
+    "area": "美国",
+    "ids": {}
+  }
+]

@@ -1,0 +1,12 @@
+MisaTV v1.7.1 — Copyright yagami-hue and MisaTV contributors.
+https://github.com/yagami-hue/MisaTV/tree/30c3b0c2a9f12ea4b1b8b1e962b0e73084e11a15
+GNU General Public License v3. See misatv-gpl3.txt in this folder.
+
+Ghosten Living 1.3.0, 2026-12-22
+lib/pages_tv/living/vod_box.dart and vod_box_search.dart adapt parts of
+lib/services/config_parser.dart, cms_source.dart, search_service.dart,
+lib/services/matching/text_key.dart, title_matching.dart and
+lib/core/utils/json_utils.dart. Modifications include declarative HTTPS
+subscriptions, TV-specific limits, cancellable searches, source matching,
+per-member storage and direct media playback without remote plugins.
+The adapted files remain covered by GPLv3. Ghosten Player is AGPLv3.

@@ -1,0 +1,7 @@
+# Windows, Python 3.11. Only fonttools is needed to build the Living APK.
+-r living_agent/requirements.txt
+fonttools==4.62.1
+Pillow>=10,<13
+# Optional catalogue and browser diagnostics
+requests>=2.32,<3
+websocket-client>=1.8,<2

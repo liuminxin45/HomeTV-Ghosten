@@ -1,0 +1,4 @@
+interface:
+  display_name: "诊断播放异常"
+  short_description: "结合脱敏的诊断记录、版本数和缺集信息定位卡顿、中断或无法续播的原因。"
+  default_prompt: "使用 $ghosten-playback-doctor 分析一次无法续播的原因。"

@@ -1,0 +1,17 @@
+# Preserve the exact upstream licence files shipped in the APK.
+assets/living/*.txt -text -whitespace
+*.gz binary
+*.ttf binary
+*.otf binary
+*.webp binary
+*.m4a binary
+*.mp4 binary
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+
+# Keep the exact per-file bytes covered by the PC handover manifest.
+tools/living_agent/*.py -text whitespace=cr-at-eol,-blank-at-eof
+tools/living_cache/public_catalogue.py -text whitespace=cr-at-eol
+tools/trial_log.py -text whitespace=cr-at-eol
+tools/living_cache/test_public_catalogue.py text eol=lf
+tools/patches/*.patch text eol=lf -whitespace

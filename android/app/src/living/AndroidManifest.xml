@@ -1,0 +1,71 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          xmlns:tools="http://schemas.android.com/tools">
+    <!-- Foreground push-to-talk only. Some TCL sets report no mic even when AudioRecord works. -->
+    <uses-permission tools:node="removeAll"/>
+    <uses-permission android:name="android.permission.INTERNET" tools:node="replace"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO" tools:node="replace"/>
+    <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+    <uses-feature android:name="android.hardware.bluetooth" tools:node="remove"/>
+    <queries tools:node="replace">
+        <package android:name="com.ghosten.player"/>
+        <package android:name="local.hometv"/>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.LEANBACK_LAUNCHER"/>
+        </intent>
+    </queries>
+    <application android:label="Ghosten 客厅版"
+                 android:allowBackup="false"
+                 tools:replace="android:label"
+                 tools:remove="android:requestLegacyExternalStorage">
+        <!-- Remove the original launch, shortcuts, file and URI handlers together. -->
+        <activity android:name="com.ghosten.player.MainActivity" tools:node="remove"/>
+        <activity android:name="io.flutter.plugins.urllauncher.WebViewActivity" tools:node="remove"/>
+        <service android:name="com.ghosten.api.ApiService" tools:node="remove"/>
+        <service android:name="com.ghosten.logger.LogcatService" tools:node="remove"/>
+        <provider android:name="com.zaihui.installplugin.InstallFileProvider" tools:node="remove"/>
+        <provider android:name="com.ghosten.player.ExploreProof"
+                  android:authorities="${applicationId}.review"
+                  android:permission="android.permission.DUMP"
+                  android:grantUriPermissions="false"
+                  android:exported="true"/>
+        <provider android:name="local.ghosten.trial.TrialProvider"
+                  android:authorities="${applicationId}.trial"
+                  android:permission="android.permission.DUMP"
+                  android:grantUriPermissions="false"
+                  android:exported="true"/>
+        <provider android:name="local.ghosten.lab.LabProvider"
+                  android:authorities="${applicationId}.lab"
+                  android:process=":lab"
+                  android:permission="android.permission.DUMP"
+                  android:grantUriPermissions="false"
+                  android:exported="true"/>
+        <provider android:name="com.ghosten.player.PairProvider"
+                  android:authorities="local.ghosten.living.pair"
+                  android:permission="android.permission.DUMP"
+                  android:grantUriPermissions="false"
+                  android:exported="true"/>
+        <activity android:name="com.ghosten.player.YouTubePlayerActivity"
+                  android:process=":youtube"
+                  android:exported="false" android:hardwareAccelerated="true"
+                  android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen"
+                  android:configChanges="keyboard|keyboardHidden|navigation|screenSize|orientation|uiMode"/>
+        <activity android:name="com.ghosten.player.LivingActivity"
+                  android:exported="true"
+                  android:launchMode="singleTop"
+                  android:theme="@style/LaunchTheme"
+                  android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+                  android:hardwareAccelerated="true"
+                  android:supportsPictureInPicture="true"
+                  android:windowSoftInputMode="adjustResize">
+            <meta-data android:name="io.flutter.embedding.android.NormalTheme"
+                       android:resource="@style/NormalTheme"/>
+            <meta-data android:name="flutter_deeplinking_enabled" android:value="false"/>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

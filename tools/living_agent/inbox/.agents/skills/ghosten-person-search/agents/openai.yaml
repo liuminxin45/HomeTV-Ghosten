@@ -1,0 +1,4 @@
+interface:
+  display_name: "查询影人作品"
+  short_description: "核实某位导演的电影、演员履历及多位演员共同出演的影视作品。"
+  default_prompt: "使用 $ghosten-person-search 查两位演员共同出演的电影。"

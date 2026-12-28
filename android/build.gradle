@@ -5,12 +5,31 @@ allprojects {
     }
 }
 
-// FIX flutter plugin install_plugin for Flutter 3.24
 subprojects {
+    ["com.android.application", "com.android.library"].each { plugin ->
+        plugins.withId(plugin) {
+            androidComponents.finalizeDsl { dsl ->
+                dsl.buildToolsVersion = "35.0.0"
+                dsl.compileSdk = 36
+            }
+        }
+    }
+    // Legacy plugins declare different AGP/Kotlin toolchains in their own
+    // build scripts. Use the host versions, as chosen in settings.gradle.
+    buildscript.configurations.classpath.resolutionStrategy.eachDependency {
+        if (requested.group == "com.android.tools.build" && requested.name == "gradle") {
+            useVersion "8.7.3"
+        }
+        if (requested.group == "org.jetbrains.kotlin" && requested.name == "kotlin-gradle-plugin") {
+            useVersion "2.1.0"
+        }
+    }
+    if (project.name == 'video_player' && project.findProperty('LIVINGPREVIEW') == '1') {
+        apply from: rootProject.file('living-player.gradle')
+    }
     afterEvaluate { project ->
         if (project.group == "com.example.installplugin") {
             project.android {
-                compileSdkVersion = 35
                 namespace = project.group
                 compileOptions {
                     sourceCompatibility = JavaVersion.VERSION_11

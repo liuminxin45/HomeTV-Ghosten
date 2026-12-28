@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission tools:node="removeAll"/>
+    <uses-permission-sdk-23 tools:node="removeAll"/>
+    <queries tools:node="removeAll"/>
+    <!-- Reject inherited activities, services, boot hooks, internet, grants and media permissions. -->
+    <application tools:node="replace" android:label="Ghosten Lab"
+                 android:allowBackup="false" android:usesCleartextTraffic="false">
+        <meta-data android:name="flutterEmbedding" android:value="2"/>
+        <meta-data android:name="io.flutter.embedding.android.EnableImpeller" android:value="false"/>
+        <provider android:name="local.ghosten.lab.LabProvider"
+                  android:authorities="${applicationId}.control"
+                  android:permission="android.permission.DUMP"
+                  android:grantUriPermissions="false" android:exported="true"/>
+    </application>
+</manifest>

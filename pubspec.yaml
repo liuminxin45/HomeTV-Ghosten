@@ -5,6 +5,7 @@ version: 0.0.0
 environment:
   sdk: ^3.7.2
 dependencies:
+  crypto: 3.0.7
   flutter:
     sdk: flutter
   flutter_localizations:
@@ -69,6 +70,7 @@ dependencies:
   volume_controller: ^3.4.1
   webview_cookie_manager_plus: ^2.0.17
   webview_flutter: ^4.13.1
+  xml: 6.5.0
 
 dev_dependencies:
   flutter_test:
@@ -80,6 +82,13 @@ flutter:
   generate: true
   assets:
     - assets/common/images/
+    - path: assets/living/
+      flavors:
+        - living
+        - lab
+    - path: docs/living/v132/three-sites.json
+      flavors:
+        - living
     - path: assets/tv/images/
       flavors:
         - tv

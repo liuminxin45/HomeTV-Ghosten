@@ -1,0 +1,4 @@
+interface:
+  display_name: "凭记忆找片"
+  short_description: "根据用户记得的剧情、场景、台词或模糊线索找出想看的电影或剧集。"
+  default_prompt: "使用 $ghosten-movie-memory 按用户讲的剧情找出最可能的作品。"

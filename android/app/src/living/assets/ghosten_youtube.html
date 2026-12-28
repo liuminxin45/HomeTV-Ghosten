@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>html,body,#player{background:black;margin:0;border:0;width:100%;height:100%;overflow:hidden;display:block}</style></head>
+<body><div id="player"></div><script>
+const clip = "__VIDEO_ID__";
+const startAt = Number("__START__");
+const silent = "__PROBE__" === "yes";
+let player, ready=false, err=0, ever=false;
+function onYouTubeIframeAPIReady() {
+  player = new YT.Player('player',{width:'100%',height:'100%',videoId:clip,
+    playerVars:{origin:location.origin,playsinline:1,controls:1,hl:'zh-CN',start:startAt,autoplay:0},
+    events:{
+      onReady:e=>{ready=true; if(silent){player.mute();player.setVolume(0)} player.getIframe().focus(); player.playVideo()},
+      onAutoplayBlocked:()=>{err=-5},
+      onStateChange:e=>{if(e.data===1){ever=true;if(err===-5)err=0}},
+      onError:e=>{err=Number(e.data)||-1}
+    }
+  })
+}
+function snapshot() {
+  return [ready?1:0,err,ready?player.getPlayerState():-1,ready?Math.floor(player.getCurrentTime()||0):0,
+    ready?Math.floor(player.getDuration()||0):0,ever?1:0,ready&&player.isMuted()?1:0];
+}
+function remote(key){
+  if(!ready || (err && err!==-5)) return;
+  if(key==='controls'){player.getIframe().focus();return}
+  if(key==='toggle') {if(player.getPlayerState()===1)player.pauseVideo();else player.playVideo()}
+  if(key==='pause') player.pauseVideo();
+  if(key==='play') player.playVideo();
+  if(key==='forward'||key==='back') player.seekTo(Math.max(0,player.getCurrentTime()+(key==='forward'?10:-10)),true);
+}
+</script><script src="https://www.youtube.com/iframe_api"></script></body></html>

@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-23",
+  "series": [
+    {
+      "id": "PbZpb3OoRG8nM3",
+      "title": "金粉世家",
+      "year": "2003",
+      "cover": "https://p.ssl.qhimg.com/d/_hao360/video/img200907_17_145736203.jpg",
+      "cdn_h_cover": null,
+      "total": 40,
+      "upinfo": 40
+    },
+    {
+      "id": "Q4FwbH7mSzXsMn",
+      "title": "田耕纪",
+      "year": "2023",
+      "cover": "https://p.ssl.qhimg.com/d/dy_2767f40dcf51a7a6fe7724bbd1b8d9ff.jpg",
+      "cdn_h_cover": null,
+      "total": 26,
+      "upinfo": 26
+    },
+    {
+      "id": "PbJuaKOnSzHmMX",
+      "title": "后宫甄嬛传",
+      "year": "2011",
+      "cover": "https://p.ssl.qhimg.com/t01358b3416fe7c90a5.jpg",
+      "cdn_h_cover": null,
+      "total": 76,
+      "upinfo": 76
+    },
+    {
+      "id": "QLpvb38YRGHlNn",
+      "title": "武林外传",
+      "year": "2006",
+      "cover": "https://p.ssl.qhimg.com/t01eba7e00bd631b155.jpg",
+      "cdn_h_cover": null,
+      "total": 81,
+      "upinfo": 81
+    },
+    {
+      "id": "RbNvbKXbRG8rNH",
+      "title": "三国演义",
+      "year": "1994",
+      "cover": "https://p.ssl.qhimg.com/t011c2932b61399990f.jpg",
+      "cdn_h_cover": null,
+      "total": 84,
+      "upinfo": 84
+    },
+    {
+      "id": "QblsaKepSGDqMH",
+      "title": "西游记",
+      "year": "1986",
+      "cover": "https://p.ssl.qhimg.com/t011e68fe3cc4f4f058.webp",
+      "cdn_h_cover": null,
+      "total": 25,
+      "upinfo": 25
+    },
+    {
+      "id": "PLFpbqLXRG8rNX",
+      "title": "水浒传",
+      "year": "1998",
+      "cover": "https://p.ssl.qhimg.com/t01cbd83d9f51abdb6d.jpg",
+      "cdn_h_cover": null,
+      "total": 43,
+      "upinfo": 43
+    },
+    {
+      "id": "Rbpoc37pRzXmNX",
+      "title": "大明王朝1566",
+      "year": "2007",
+      "cover": "https://p.ssl.qhimg.com/d/dy_47cef1efcf92f15fa9995103d184c7f7.",
+      "cdn_h_cover": null,
+      "total": 46,
+      "upinfo": 46
+    },
+    {
+      "id": "Q4NpbH7kRmXmMH",
+      "title": "琅琊榜",
+      "year": "2015",
+      "cover": "https://p.ssl.qhimg.com/t01ebf37b33948f1820.jpg",
+      "cdn_h_cover": null,
+      "total": 54,
+      "upinfo": 54
+    },
+    {
+      "id": "QbNvan7lRWDoMn",
+      "title": "知否知否应是绿肥红瘦",
+      "year": "2018",
+      "cover": "https://p.ssl.qhimg.com/d/dy_cd8690c95c8bd93aac6ff85060439cd0.jpg",
+      "cdn_h_cover": null,
+      "total": 78,
+      "upinfo": 78
+    },
+    {
+      "id": "Q4Rxb07lSz0qNn",
+      "title": "庆余年",
+      "year": "2019",
+      "cover": "https://p.ssl.qhimg.com/d/dy_f42c18320d2c44351bbe7bf956707a32.jpg",
+      "cdn_h_cover": null,
+      "total": 46,
+      "upinfo": 46
+    },
+    {
+      "id": "RbRrb07mRGbpNH",
+      "title": "狂飙",
+      "year": "2023",
+      "cover": "https://p.ssl.qhimg.com/d/dy_489c903c0627ef7d1a8a70588007c387.jpg",
+      "cdn_h_cover": null,
+      "total": 39,
+      "upinfo": 39
+    },
+    {
+      "id": "QbRocX7mRmPrN3",
+      "title": "漫长的季节",
+      "year": "2023",
+      "cover": "https://p.ssl.qhimg.com/d/dy_0ee95994a397808fba69b8c55db015fd.",
+      "cdn_h_cover": null,
+      "total": 12,
+      "upinfo": 12
+    },
+    {
+      "id": "QbNvc07lSG8pMn",
+      "title": "隐秘的角落",
+      "year": "2020",
+      "cover": "https://p.ssl.qhimg.com/d/dy_00b3e47ac3c5ef7021984b6a58ec6488.jpg",
+      "cdn_h_cover": null,
+      "total": 12,
+      "upinfo": 12
+    },
+    {
+      "id": "PbFrcX7oRzDrNH",
+      "title": "广州风云",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_fe75b010f1f73ff4a238cfcf9755c5d1.jpg",
+      "cdn_h_cover": null,
+      "total": 36,
+      "upinfo": 16
+    },
+    {
+      "id": "PLNvcX7oRzDuNn",
+      "title": "心诉",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_a83c23a5a04be0f6caeb6494f7e460ea.jpg",
+      "cdn_h_cover": null,
+      "total": 30,
+      "upinfo": 12
+    },
+    {
+      "id": "PLhxc07oRzDsNn",
+      "title": "隐瞒之事",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_28e2491b910a3e89f3672f2a4a555d65.jpg",
+      "cdn_h_cover": null,
+      "total": 24,
+      "upinfo": 11
+    },
+    {
+      "id": "QLFsaH7oRz8uNX",
+      "title": "云初令",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_519d8053d549c83e2eca3153ccae16bd.jpg",
+      "cdn_h_cover": null,
+      "total": 24,
+      "upinfo": 24
+    },
+    {
+      "id": "PbZxbX7oRzDmMn",
+      "title": "火场追凶",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_9931b61bb15429f3c62d7ba83b0160f1.jpg",
+      "cdn_h_cover": null,
+      "total": 20,
+      "upinfo": 16
+    },
+    {
+      "id": "RLFobH7oRz8tNH",
+      "title": "疾风劲草",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_a8a6e46ea420dd84bd282f1deb98e6f6.jpg",
+      "cdn_h_cover": null,
+      "total": 12,
+      "upinfo": 12
+    },
+    {
+      "id": "QbJocX7oRz8tMn",
+      "title": "此刻的生活",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_62af687f8aa94ce097617454dc94a13e.",
+      "cdn_h_cover": null,
+      "total": 30,
+      "upinfo": 30
+    },
+    {
+      "id": "QbJsbn7oRz8lOX",
+      "title": "古乐风华录",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_02296ccea299e3d222be728a3860f0bc.jpg",
+      "cdn_h_cover": null,
+      "total": 40,
+      "upinfo": 40
+    },
+    {
+      "id": "PrpocX7oRz4sM3",
+      "title": "不为人知的故事",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_29f73b8772f50917ecf6bb7c706c627f.jpg",
+      "cdn_h_cover": null,
+      "total": 21,
+      "upinfo": 21
+    },
+    {
+      "id": "PLNxaX7oRz4nNn",
+      "title": "无声的回响",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_56c42feee98d42f029cd62589addd687.jpg",
+      "cdn_h_cover": null,
+      "total": 14,
+      "upinfo": 14
+    },
+    {
+      "id": "PLRxb07oRz4nN3",
+      "title": "两京十五日",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_52c59f4574ef36d85ce7b1cd3412af17.jpg",
+      "cdn_h_cover": null,
+      "total": 26,
+      "upinfo": 26
+    },
+    {
+      "id": "RbNvan7oRz0tM3",
+      "title": "十万狂花入梦来",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_10635884085e9ac8590615afd764bd8b.jpg",
+      "cdn_h_cover": null,
+      "total": 30,
+      "upinfo": 30
+    },
+    {
+      "id": "PLdxaX7nTGbtOX",
+      "title": "今天是太阳雨",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_0eaf2f0a759b40f931ba13f8da90af93.jpg",
+      "cdn_h_cover": null,
+      "total": 24,
+      "upinfo": 24
+    },
+    {
+      "id": "Q4VubX7oRz0lM3",
+      "title": "谷雨",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_3d63f0f1fbea816d0b781827c48951ea.jpg",
+      "cdn_h_cover": null,
+      "total": 30,
+      "upinfo": 30
+    },
+    {
+      "id": "PbJpcX7nTGXqOH",
+      "title": "尚公主",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_23b82d04e8c57783dd588d0422540982.",
+      "cdn_h_cover": null,
+      "total": 40,
+      "upinfo": 40
+    },
+    {
+      "id": "QLFqan7nTGbqMH",
+      "title": "走马上任",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_a507c03c7c49d7a8d5bc10ff2da9a863.",
+      "cdn_h_cover": null,
+      "total": 40,
+      "upinfo": 40
+    },
+    {
+      "id": "Qrlqan7nTGXpNX",
+      "title": "小城良方",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_a7d9bcad3f01688174d07df6bf1c69dc.jpg",
+      "cdn_h_cover": null,
+      "total": 29,
+      "upinfo": 29
+    },
+    {
+      "id": "QbFran7nTGXlMH",
+      "title": "嫁金钗",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_c277f8967be8aa391c11f12346dc3d68.jpg",
+      "cdn_h_cover": null,
+      "total": 30,
+      "upinfo": 30
+    },
+    {
+      "id": "QLdqbX7nTGXmM3",
+      "title": "醉梦",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_82491ac6a3fb3a716120bec6243b090b.",
+      "cdn_h_cover": null,
+      "total": 18,
+      "upinfo": 18
+    },
+    {
+      "id": "PrVscX7nTGPsMH",
+      "title": "余红旧事",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_0fcfac8328fec8dcd8b7f1b98a29e273.jpg",
+      "cdn_h_cover": null,
+      "total": 34,
+      "upinfo": 34
+    },
+    {
+      "id": "RLNpbn7nTGPoNH",
+      "title": "我不是大师",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_820a19791deca2dcd83cb60946e0855c.jpg",
+      "cdn_h_cover": null,
+      "total": 24,
+      "upinfo": 24
+    },
+    {
+      "id": "PrNsaH7nTGHpM3",
+      "title": "兰香如故",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_5cf5c251f3322d3f6655b6107ff40c68.",
+      "cdn_h_cover": null,
+      "total": 47,
+      "upinfo": 47
+    },
+    {
+      "id": "PrFrb07nTGHmN3",
+      "title": "深渊无间",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_cf280fc7973d1894ce61f7056ae547ff.jpg",
+      "cdn_h_cover": null,
+      "total": 16,
+      "upinfo": 16
+    },
+    {
+      "id": "Q4ZqaX7nTG8sNX",
+      "title": "早春晴朗",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_3fdcbcfb9ff232cc4fbe5da1419f46f9.jpg",
+      "cdn_h_cover": null,
+      "total": 24,
+      "upinfo": 24
+    },
+    {
+      "id": "RLFtbH7nTG4pN3",
+      "title": "九门",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_609056694d5cb2649822d1f133c60653.jpg",
+      "cdn_h_cover": null,
+      "total": 30,
+      "upinfo": 30
+    },
+    {
+      "id": "QrdtbH7nTzbtNX",
+      "title": "悬案",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_10343a125f9522c48fd2bcbbfddc5078.jpg",
+      "cdn_h_cover": null,
+      "total": 17,
+      "upinfo": 17
+    },
+    {
+      "id": "RLJsaX7nTzPqM3",
+      "title": "主角",
+      "year": "2026",
+      "cover": "https://p.ssl.qhimg.com/d/dy_bcd6a4ed227532b2b42e579a792a2a29.",
+      "cdn_h_cover": null,
+      "total": 48,
+      "upinfo": 48
+    },
+    {
+      "id": "QLJobH7nSm8sOX",
+      "title": "唐朝诡事录之长安",
+      "year": "2025",
+      "cover": "https://p.ssl.qhimg.com/d/dy_7dded150374bd42092e059ef6dcb8b03.jpg",
+      "cdn_h_cover": null,
+      "total": 40,
+      "upinfo": 40
+    },
+    {
+      "id": "tvmaze-91604",
+      "title": "聪明镇",
+      "year": "2026",
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/634/1586273.jpg",
+      "cdn_h_cover": "https://static.tvmaze.com/uploads/images/original_untouched/622/1557430.jpg",
+      "total": 10,
+      "upinfo": 10,
+      "source": "TVmaze",
+      "original": "Bloody Smart",
+      "tag": "悬疑",
+      "actor": "陈姸霏 / 梁咏琪 / 余杰恩",
+      "description": "母女搬进一座以高升学率闻名的小镇。新的校园生活开始后，女儿渐渐发现，优异的成绩背后藏着令人不安的秘密。"
+    },
+    {
+      "id": "tvmaze-82",
+      "title": "权力的游戏",
+      "year": "2011",
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/498/1245274.jpg",
+      "cdn_h_cover": "https://static.tvmaze.com/uploads/images/original_untouched/213/533549.jpg",
+      "total": null,
+      "upinfo": null,
+      "source": "TVmaze",
+      "original": "Game of Thrones",
+      "seasonSizes": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        7,
+        6
+      ]
+    },
+    {
+      "id": "tvmaze-44778",
+      "title": "龙之家族",
+      "year": "2022",
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/627/1568449.jpg",
+      "cdn_h_cover": "https://static.tvmaze.com/uploads/images/original_untouched/218/547436.jpg",
+      "total": null,
+      "upinfo": null,
+      "source": "TVmaze",
+      "original": "House of the Dragon",
+      "seasonYears": {
+        "1": "2022",
+        "2": "2024",
+        "3": "2026"
+      }
+    },
+    {
+      "id": "tvmaze-169",
+      "title": "绝命毒师",
+      "year": "2008",
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/501/1253519.jpg",
+      "cdn_h_cover": "https://static.tvmaze.com/uploads/images/original_untouched/219/547904.jpg",
+      "total": null,
+      "upinfo": null,
+      "source": "TVmaze",
+      "original": "Breaking Bad",
+      "seasonSizes": [
+        7,
+        13,
+        13,
+        13,
+        16
+      ]
+    },
+    {
+      "id": "tvmaze-2993",
+      "title": "怪奇物语",
+      "year": "2016",
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/595/1489169.jpg",
+      "cdn_h_cover": "https://static.tvmaze.com/uploads/images/original_untouched/70/175852.jpg",
+      "total": null,
+      "upinfo": null,
+      "source": "TVmaze",
+      "original": "Stranger Things",
+      "seasonSizes": [
+        8,
+        9,
+        8,
+        9,
+        8
+      ]
+    },
+    {
+      "id": "tvmaze-84341",
+      "title": "新聊斋",
+      "year": "2026",
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/658/1645839.jpg",
+      "cdn_h_cover": "https://static.tvmaze.com/uploads/images/original_untouched/656/1641829.jpg",
+      "total": 40,
+      "upinfo": null,
+      "source": "TVmaze",
+      "original": "Liao Zhai"
+    },
+    {
+      "id": "tvmaze-95117",
+      "title": "风生水起",
+      "year": "2026",
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/653/1634450.jpg",
+      "cdn_h_cover": "https://static.tvmaze.com/uploads/images/original_untouched/653/1633298.jpg",
+      "total": 24,
+      "upinfo": 24,
+      "source": "TVmaze",
+      "original": "Rising Turbulence"
+    },
+    {
+      "id": "tvmaze-17715",
+      "title": "名姝",
+      "year": "2017",
+      "cover": "https://static.tvmaze.com/uploads/images/original_untouched/204/512036.jpg",
+      "cdn_h_cover": "https://static.tvmaze.com/uploads/images/original_untouched/222/556302.jpg",
+      "total": null,
+      "upinfo": null,
+      "source": "TVmaze",
+      "original": "Harlots",
+      "seasonSizes": [
+        8,
+        8,
+        8
+      ],
+      "seasonYears": {
+        "1": "2017",
+        "2": "2018",
+        "3": "2019"
+      }
+    }
+  ]
+}

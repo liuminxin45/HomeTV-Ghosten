@@ -43,3 +43,44 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Local machine, credentials, private data, and produced packages
+/-
+.env
+.env.*
+!.env.example
+__pycache__/
+.venv/
+.ruff_cache/
+*.jks
+*.keystore
+*.pem
+*.p12
+*.key
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+*.apk
+*.aab
+*.apks
+*.aar
+*.jsonl
+**/local.properties
+**/key.properties
+**/google-services.json
+**/client_secret*.json
+**/cookies.txt
+
+# Field captures, reports and raw device traces stay on the owner's machine.
+# These inputs are consumed directly by the player, agent, and test suite.
+/docs/living/**/*.png
+/docs/living/**/*.jpg
+/docs/living/**/*.zip
+/docs/living/**/*.mp4
+/docs/living/**/*.txt
+/docs/living/**/*.json
+!/docs/living/video-hub/art/*.png
+!/docs/living/v131/ghosten-open-feeds.json
+!/docs/living/v132/three-sites.json
+!/docs/living/v154/protocol/*.json

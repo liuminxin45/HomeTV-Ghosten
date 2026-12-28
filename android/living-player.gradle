@@ -1,0 +1,56 @@
+// Pinned Ghosten plugin has no LoadControl extension point. Stage its Kotlin
+// sources only for the living flavor. Never edit the shared Flutter pub cache.
+def staged = layout.buildDirectory.dir('generated/livingPlayer')
+def inject = tasks.register('stageLivingPlayer', Sync) {
+    from('src/main/kotlin') {
+        exclude 'com/ghosten/videoplayer/Media3PlayerView.kt'
+    }
+    from(rootProject.file('living-buffer'))
+    from(rootProject.file('trial'))
+    into(staged)
+    def relativePath = 'com/ghosten/videoplayer/Media3PlayerView.kt'
+    def source = file("src/main/kotlin/${relativePath}")
+    inputs.file(source)
+    doLast {
+        def original = source.getText('UTF-8')
+        def edits = [
+            'private var player: ExoPlayer':
+                'private lateinit var livingStats: LivingPlaybackAnalytics\n    private var player: ExoPlayer',
+            'val player = ExoPlayer.Builder(context)':
+                'val stats = LivingPlaybackAnalytics()\n        livingStats = stats\n' +
+                '        val player = ExoPlayer.Builder(context)\n' +
+                '            .setBandwidthMeter(androidx.media3.exoplayer.upstream.DefaultBandwidthMeter.Builder(context).build())\n' +
+                '            .setLoadControl(LivingLoadControl(context, stats))',
+            'DefaultDataSource.Factory(context, httpDataSourceFactory)':
+                'DefaultDataSource.Factory(context, httpDataSourceFactory).setTransferListener(stats)',
+            'player.addListener(this)':
+                'if (System.getProperty("local.ghosten.fixture.silent") == "1") {\n' +
+                '            player.volume = 0f\n' +
+                '            player.trackSelectionParameters = player.trackSelectionParameters.buildUpon()\n' +
+                '                .setTrackTypeDisabled(androidx.media3.common.C.TRACK_TYPE_AUDIO, true).build()\n' +
+                '        }\n' +
+                '        player.addAnalyticsListener(stats)\n        player.addListener(this)',
+            'val currentTotalRxBytes = TrafficStats.getTotalRxBytes()':
+                'livingStats.tick(player)\n                val currentTotalRxBytes = TrafficStats.getTotalRxBytes()'
+        ]
+        def patched = original
+        edits.each { anchor, replacement ->
+            if (original.count(anchor) != 1) {
+                throw new GradleException('Review Media3PlayerView buffering and analytics before updating video_player')
+            }
+            patched = patched.replace(anchor, replacement)
+        }
+        def target = new File(staged.get().asFile, relativePath)
+        target.parentFile.mkdirs()
+        target.setText(patched, 'UTF-8')
+    }
+}
+
+plugins.withId('com.android.library') {
+    androidComponents.finalizeDsl { dsl ->
+        dsl.sourceSets.main.java.setSrcDirs(['src/main/java'])
+        dsl.sourceSets.main.kotlin.setSrcDirs([staged])
+        kotlin.sourceSets.main.kotlin.setSrcDirs([staged])
+    }
+    tasks.named('preBuild').configure { dependsOn(inject) }
+}
